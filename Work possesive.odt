@@ -1,0 +1,30 @@
+Funcion variable_de_retorno <- Nombre ( Argumentos )
+	
+Fin Funcion
+
+Algoritmo cajeroautomanico
+	
+	Escribir " tu saldo es 1000"
+	Escribir " consultar saldo"
+	Escribir "depositar dinero"
+	Escribir " retirar dinero"
+	Escribir "salir"
+	leer menu
+Segun menu Hacer
+	1:
+		consultar_saldo
+	
+		2:
+			depositar_dinero
+			
+		opcion_3:
+			secuencia_de_acciones_3
+		De Otro Modo:
+			secuencia_de_acciones_dom
+	Fin Segun
+	
+	
+	
+	
+	
+FinAlgoritmo
